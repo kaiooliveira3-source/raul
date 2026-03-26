@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Timer Contador</title>
+</head>
+<body style="font-family: Verdana, sans-serif; text-align:center; background-color:#ffe6e6;">
+    <h1><b>Timer Contador</b></h1>
+    <p>Tempo decorrido: <span id="tempo">0</span> segundos</p>
+    <button onclick="iniciar()">Iniciar</button>
+    <button onclick="parar()">Parar</button>
+    <button onclick="resetar()">Resetar</button>
+    <p><a href="/" style="font-weight:bold;">Voltar</a></p>
+
+    <script>
+        let contador;
+        let tempo = 0;
+        function iniciar() {
+            if (!contador) {
+                contador = setInterval(() => {
+                    tempo++;
+                    document.getElementById('tempo').textContent = tempo;
+                }, 1000);
+            }
+        }
+        function parar() {
+            clearInterval(contador);
+            contador = null;
+        }
+        function resetar() {
+            parar();
+            tempo = 0;
+            document.getElementById('tempo').textContent = tempo;
+        }
+    </script>
+</body>
+</html>

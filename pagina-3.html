@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Sorteio de Número</title>
+</head>
+<body style="font-family: Tahoma, sans-serif; text-align:center; background-color:#ffffe0;">
+    <h1><b>Sorteio de Número</b></h1>
+    <p>Escolha o intervalo:</p>
+    <input type="number" id="min" placeholder="Mínimo" value="1">
+    <input type="number" id="max" placeholder="Máximo" value="10">
+    <button onclick="sortear()">Sortear</button>
+    <p id="resultado" style="font-weight:bold; margin-top:20px;"></p>
+    <a href="/" style="font-weight:bold;">Voltar</a>
+
+    <script>
+        function sortear() {
+            const min = Number(document.getElementById('min').value);
+            const max = Number(document.getElementById('max').value);
+            if (min >= max) {
+                document.getElementById('resultado').textContent = 'O máximo deve ser maior que o mínimo!';
+                return;
+            }
+            const numero = Math.floor(Math.random() * (max - min + 1)) + min;
+            document.getElementById('resultado').textContent = 'Número sorteado: ' + numero;
+        }
+    </script>
+</body>
+</html>

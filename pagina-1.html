@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Contador Interativo</title>
+</head>
+<body style="font-family: Verdana, sans-serif; text-align:center; background-color:#fff0f5;">
+    <h1><b>Contador de Cliques</b></h1>
+    <p>Clique no botão para aumentar o contador:</p>
+    <button onclick="clicar()">Clique Aqui</button>
+    <p id="contador" style="font-weight:bold;">0</p>
+    <a href="/" style="font-weight:bold;">Voltar</a>
+
+    <script>
+        let count = 0;
+        function clicar() {
+            count++;
+            document.getElementById('contador').textContent = count;
+        }
+    </script>
+</body>
+</html>

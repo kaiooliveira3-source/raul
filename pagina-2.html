@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Mensagem Secreta</title>
+</head>
+<body style="font-family: 'Courier New', monospace; text-align:center; background-color:#e6ffe6;">
+    <h1><b>Mensagem Secreta</b></h1>
+    <p>Digite algo para revelar a mensagem invertida:</p>
+    <input type="text" id="msg" placeholder="Escreva algo">
+    <button onclick="revelar()">Revelar</button>
+    <p id="saida" style="font-weight:bold; margin-top:20px;"></p>
+    <a href="/" style="font-weight:bold;">Voltar</a>
+
+    <script>
+        function revelar() {
+            const msg = document.getElementById('msg').value;
+            const invertida = msg.split('').reverse().join('');
+            document.getElementById('saida').textContent = invertida;
+        }
+    </script>
+</body>
+</html>

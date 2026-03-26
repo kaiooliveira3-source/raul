@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Boas-Vindas Interativa</title>
+</head>
+<body style="font-family: Arial, sans-serif; text-align:center; background-color: #f0f8ff;">
+    <h1><b>Bem-vindo!</b></h1>
+    <p>Clique no botão para mudar a cor de fundo:</p>
+    <button onclick="mudarCor()">Mudar Cor</button>
+
+    <ul style="list-style:none; margin-top:20px;">
+        <li><a href="/pagina-1">Página 1</a></li>
+        <li><a href="/pagina-2">Página 2</a></li>
+        <li><a href="/pagina-3">Página 3</a></li>
+        <li><a href="/pagina-4">Página 4</a></li>
+        <li><a href="/pagina-5">Página 5</a></li>
+    </ul>
+
+    <script>
+        const cores = ['#f0f8ff','#ffebcd','#e6ffe6','#fff0f5','#ffffe0','#e0ffff'];
+        function mudarCor() {
+            const cor = cores[Math.floor(Math.random() * cores.length)];
+            document.body.style.backgroundColor = cor;
+        }
+    </script>
+</body>
+</html>
